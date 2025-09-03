@@ -1,0 +1,4 @@
+Artemis have released an improved version of the circulating supply metrics. Its outlined in their article here. https://www.artemisanalytics.com/resources/outstanding-supply
+Circulating Supply (revised) & Outstanding Supply (new)
+@Conor needs to pull in these 2 fields into J-RAW, although (Circ Supply) should already be there. 
+@Luc - Artemis need to confirm if their MC or FDMC/FDV metric now uses the revised "Circulating Supply" metric in the calculation (Price x Circ Supply = . If so we should apply the Artemis field to all of our custom ratio calculations eg. MC/Fees etc. We also need to make sure F tables now reflect the new MC or FDMC/FDV
